@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "title": "SEA Top 10 Games — Spend Radar Dataset",
+    "purpose": "Data layer for a gamer-rewards-card POC dashboard. Maps live/upcoming in-game events to expected cardholder spend windows in Southeast Asia.",
+    "generated": "2026-06-12",
+    "region_scope": ["Indonesia", "Vietnam", "Thailand", "Philippines", "Malaysia", "Singapore"],
+    "confidence_levels": {
+      "confirmed": "Officially announced by publisher",
+      "leaked": "Datamined or consistently reported, not official",
+      "projected": "Pattern-based estimate"
+    }
+  },
+  "macro_context": {
+    "sea_gaming_market_2026_usd_bn": 8.7,
+    "sea_gaming_cagr_pct": 11.4,
+    "mobile_share_of_sea_gaming_pct": 70.8,
+    "free_to_play_share_pct": 75.6,
+    "dominant_genre": "MOBA & strategy (~30% of market)",
+    "largest_market": "Indonesia (~29.5% share, ~96% mobile preference)",
+    "mega_spend_window": {
+      "name": "FIFA World Cup 2026",
+      "dates": "2026-06-11 to 2026-07-19",
+      "why_it_matters": "First 48-team World Cup. Every major football game (EA FC Mobile, eFootball, Roblox FIFA event) is running tournament-length monetization campaigns. SEA is football-obsessed; expect a 6-week cross-title spend surge in football game top-ups."
+    }
+  },
+  "games": [
+    {
+      "rank": 1,
+      "name": "Mobile Legends: Bang Bang",
+      "publisher": "Moonton",
+      "genre": "MOBA",
+      "sea_strongholds": ["Indonesia", "Philippines", "Malaysia", "Singapore", "Myanmar", "Cambodia"],
+      "monetization": ["Diamonds (IAP currency)", "Skins", "Starlight Pass (300/750 diamonds)", "Collector skin draws", "Limited IP collab skins"],
+      "spend_outlook": "HIGH",
+      "events": [
+        {"name": "Hirara (new Assassin hero) + Season 41 patch", "window": "2026-06-17", "status": "confirmed", "spend_driver": "New hero purchase + launch skin bundle"},
+        {"name": "ALLSTAR 2026 'Rolling Tides' skin series / Tidal Treasure Hunt", "window": "2026-04-30 to 2026-06-28", "status": "confirmed", "spend_driver": "Event skin draws; deadline pressure before June 28"},
+        {"name": "Kimmy Collector skin", "window": "2026-06", "status": "confirmed", "spend_driver": "Collector draws are MLBB's highest-ARPU mechanic (gacha-style)"},
+        {"name": "Harith June Starlight Pass", "window": "2026-06", "status": "confirmed", "spend_driver": "Monthly pass renewal (300-750 diamonds)"},
+        {"name": "Sanrio collab live; Jujutsu Kaisen skin resale", "window": "2026-06", "status": "leaked", "spend_driver": "Limited IP collabs drive FOMO spend; old collab skins never re-sold, so resales spike top-ups"}
+      ],
+      "card_insight": "MLBB is the anchor title for any SEA gamer card: #1 revenue MOBA in Indonesia, Thailand, Vietnam. Diamond top-ups flow through app stores AND third-party channels (Codashop, UniPin) — enrichment must catch both.",
+      "nudge_example": "Hirara drops June 17 with Season 41 — earn 5x points on your MLBB diamond top-up this week.",
+      "spend_channels": ["Google Play", "App Store", "Codashop", "UniPin", "Razer Gold"]
+    },
+    {
+      "rank": 2,
+      "name": "Garena Free Fire",
+      "publisher": "Garena (Sea Ltd)",
+      "genre": "Battle Royale",
+      "sea_strongholds": ["Indonesia", "Vietnam", "Thailand", "Philippines"],
+      "monetization": ["Diamonds", "Booyah Pass (monthly)", "Luck Royale spins", "Magic Cube bundles", "Collab crates"],
+      "spend_outlook": "HIGH",
+      "events": [
+        {"name": "OB54 update", "window": "2026-06-24 (expected)", "status": "leaked", "spend_driver": "New character 'Ray', 3D Social Lobby, Weapon Awakening, Rush Board luck royale"},
+        {"name": "9th Anniversary celebration", "window": "2026-06-24 to 2026-07-15 (expected)", "status": "leaked", "spend_driver": "Anniversary = biggest annual engagement spike; free Magic Cube pulls lapsed players back, legendary bundle resales (Joker, Night Clown) convert them to spenders"},
+        {"name": "June 'Outer Space' Booyah Pass", "window": "2026-06", "status": "leaked", "spend_driver": "Monthly pass renewal"},
+        {"name": "Dragon Ball Z collab", "window": "OB54 cycle", "status": "leaked", "spend_driver": "Major anime IP crate/bundle spending"},
+        {"name": "Naruto Chapter 1 resale", "window": "2026-07 to 2026-08 (possible)", "status": "leaked", "spend_driver": "Nostalgia resale of top-performing past collab"}
+      ],
+      "card_insight": "Free Fire is the mass-market BR of SEA. Critically, a large share of Vietnamese/Indonesian diamond spend routes through LOCAL payment rails (e-wallets, carrier billing, voucher cards like UniPin/Codashop), NOT app-store billing. A card that earns points on those rails captures spend competitors can't see.",
+      "nudge_example": "Free Fire turns 9 on June 24 — OB54 + anniversary bundles drop. Top up via Codashop with your card for bonus points.",
+      "spend_channels": ["Google Play", "Codashop", "UniPin", "Garena Shells / prepaid vouchers", "Local e-wallets (MoMo, GoPay, ShopeePay)"]
+    },
+    {
+      "rank": 3,
+      "name": "Honor of Kings",
+      "publisher": "Tencent / Level Infinite (TiMi)",
+      "genre": "MOBA",
+      "sea_strongholds": ["Malaysia", "Thailand", "Indonesia (growing)"],
+      "monetization": ["Tokens/Starstones", "Hero unlocks", "Skins (incl. localized SEA-culture skins)", "Honor Pass"],
+      "spend_outlook": "HIGH",
+      "events": [
+        {"name": "'Plus' Version Update — 4 new heroes at once (Devara, Annette, +2), 90+ hero reworks, S15", "window": "2026-06-17", "status": "confirmed", "spend_driver": "Biggest content drop in HoK's history: hero unlock spending x4, plus Spriteling event and new Consignment Market economy"},
+        {"name": "'World-changing' Canyon event tease", "window": "2026-06-27", "status": "confirmed", "spend_driver": "Mystery map/mode event — second engagement spike in the same month"},
+        {"name": "KPL Split 2 / AoV Premier League crossover esports", "window": "2026-06-17 onward", "status": "confirmed", "spend_driver": "Esports viewership correlates with skin/battle-pass purchases"}
+      ],
+      "card_insight": "Tencent is pushing HoK hard in SEA with localized content (e.g., Indonesian Wayang Kulit Wukong skin) and is consolidating the AoV/HoK split. Two stacked spend windows (June 17 + June 27) make it the densest event calendar of the month.",
+      "nudge_example": "4 new heroes hit Honor of Kings June 17 — the biggest patch ever. Unlock them all with bonus points on token top-ups.",
+      "spend_channels": ["Google Play", "App Store", "Midasbuy", "Codashop"]
+    },
+    {
+      "rank": 4,
+      "name": "Genshin Impact",
+      "publisher": "HoYoverse",
+      "genre": "Open-world gacha RPG",
+      "sea_strongholds": ["Thailand", "Malaysia", "Singapore", "Philippines", "Vietnam"],
+      "monetization": ["Genesis Crystals", "Welkin Moon ($5/mo)", "Battle Pass", "Limited character/weapon banners (gacha)"],
+      "spend_outlook": "HIGH",
+      "events": [
+        {"name": "v6.6 Phase 2: Lohen debut + Mavuika rerun banners", "window": "2026-06-09 to 2026-06-30", "status": "confirmed", "spend_driver": "New 5-star debut + popular rerun; hard June 30 deadline is the cleanest spend predictor in gacha"},
+        {"name": "v6.7 (Luna VIII): Sandrone debut (drip-marketed)", "window": "2026-07-01 onward", "status": "confirmed", "spend_driver": "Final Nod-Krai patch; fan-favorite Harbinger character"},
+        {"name": "v7.0 Snezhnaya region + Cryo Archon (Tsaritsa)", "window": "2026-08-12", "status": "confirmed", "spend_driver": "X.0 region launches are Genshin's biggest revenue quarters; expect players saving now, then spending big in August"}
+      ],
+      "card_insight": "Gacha spend is deadline-driven and bursty: banners run ~3 weeks and never immediately return. Transaction enrichment can literally predict spend timing from the public banner calendar. Welkin Moon ($5/mo) is also a perfect recurring-subscription detection demo.",
+      "nudge_example": "Lohen's banner ends June 30 — last chance pulls. Genesis Crystal top-ups earn 5x points this week.",
+      "spend_channels": ["Google Play", "App Store", "HoYoverse web store (lower fees, growing share)", "Razer Gold", "Codashop"]
+    },
+    {
+      "rank": 5,
+      "name": "Arena of Valor (Liên Quân Mobile / RoV)",
+      "publisher": "Garena (SEA publishing) / TiMi",
+      "genre": "MOBA",
+      "sea_strongholds": ["Vietnam (national game)", "Thailand (as RoV)"],
+      "monetization": ["Vouchers/gems", "Skins (incl. HoK-ported Legendary skins)", "Seasonal passes", "Esports-linked events"],
+      "spend_outlook": "MEDIUM-HIGH",
+      "events": [
+        {"name": "June skin wave incl. HoK-transfer Legendary SS skins (Paine gets Sima Yi's 'Cuu Son Tuong Lieu'; Dolia mermaid skin)", "window": "2026-06", "status": "confirmed", "spend_driver": "Vietnamese community calls June one of the busiest skin months of the year; Legendary-tier skins are the top price point"},
+        {"name": "AoV Premier League 2026 Swiss Stage + Playoffs", "window": "2026-06-18 to 2026-07-19", "status": "confirmed", "spend_driver": "Esports season = event passes, prediction events, themed skins"}
+      ],
+      "card_insight": "Vietnam's #1 game by cultural weight. Massive share of spend goes through local rails — MoMo, ZaloPay, Garena prepaid cards — invisible to app-store-only data. Strong argument for a MoMo/ZaloPay co-brand or local-rail earn category.",
+      "nudge_example": "Lien Quan's June Legendary skin wave is live — top up via MoMo with your card and earn double points.",
+      "spend_channels": ["Local e-wallets (MoMo, ZaloPay)", "Garena prepaid", "Google Play", "Codashop"]
+    },
+    {
+      "rank": 6,
+      "name": "Roblox",
+      "publisher": "Roblox Corporation",
+      "genre": "UGC platform",
+      "sea_strongholds": ["Philippines", "Thailand", "Indonesia (bookings +700% YoY in 2025)", "Vietnam"],
+      "monetization": ["Robux purchases", "Premium subscription", "Gift cards", "In-experience passes"],
+      "spend_outlook": "HIGH (fastest growing)",
+      "events": [
+        {"name": "Official FIFA World Cup 2026 event (FIFA Super Soccer hub, all 48 teams, live scores)", "window": "2026-06-05 to 2026-07-31", "status": "confirmed", "spend_driver": "1.1B+ visits to FIFA experience; tournament-long engagement"},
+        {"name": "KPop Demon Hunters Netflix collab", "window": "ongoing 2026", "status": "confirmed", "spend_driver": "Major engagement surge; marketplace item spending"},
+        {"name": "Long-tail UGC boom", "window": "ongoing", "status": "confirmed", "spend_driver": "65% of Robux spend growth now comes from experiences outside the top 10 — spend is diversifying, not concentrating"}
+      ],
+      "card_insight": "The youth/family wallet. APAC DAUs +57% YoY, APAC hours +77%, Indonesia bookings +700% — SEA is Roblox's fastest-growing region on earth. Robux gift cards sold at convenience stores (7-Eleven, Alfamart) are a huge offline spend channel: a card with retail gift-card earn captures the parent purchase.",
+      "nudge_example": "FIFA World Cup is live on Roblox until July 31 — Robux top-ups and gift cards earn bonus points all tournament.",
+      "spend_channels": ["Google Play", "App Store", "Roblox gift cards (convenience-store retail)", "roblox.com direct"]
+    },
+    {
+      "rank": 7,
+      "name": "PUBG Mobile",
+      "publisher": "Tencent / Level Infinite (Krafton IP)",
+      "genre": "Battle Royale",
+      "sea_strongholds": ["Indonesia", "Malaysia", "Thailand", "Vietnam"],
+      "monetization": ["UC (Unknown Cash)", "Royale Pass", "Lucky Spins/crates", "Ultimate Sets", "IP collab crates"],
+      "spend_outlook": "HIGH",
+      "events": [
+        {"name": "v4.4 live: aespa K-pop collab", "window": "2026-06-01 onward", "status": "confirmed", "spend_driver": "K-pop collabs are top crate-spend events in SEA"},
+        {"name": "Football World Cup-themed event + jersey crates", "window": "2026-06-01 onward", "status": "leaked", "spend_driver": "World Cup tie-in cosmetics"},
+        {"name": "Second 4.4 Ultimate Set", "window": "2026-06-26", "status": "leaked", "spend_driver": "Ultimate sets are the highest-ticket cosmetic tier (often $100+ to complete)"},
+        {"name": "v4.5: Naruto collab + Spider-Man: Brand New Day collab + Ferrari vehicle skins", "window": "beta 2026-06-09; global late June", "status": "confirmed (Spider-Man, June 6 announcement); leaked (Naruto, Ferrari)", "spend_driver": "Triple-IP update = stacked crate spending into July"}
+      ],
+      "card_insight": "PUBG Mobile monetizes through luck-spin crates with very high whale ceilings. Collab density in June-July 2026 (aespa → Naruto → Spider-Man → Ferrari) makes it a reliable recurring top-up pattern to enrich and reward.",
+      "nudge_example": "Spider-Man swings into PUBG Mobile with v4.5 — UC top-ups via Midasbuy earn 5x points at launch.",
+      "spend_channels": ["Midasbuy (Tencent direct, big in SEA)", "Google Play", "App Store", "Codashop"]
+    },
+    {
+      "rank": 8,
+      "name": "EA Sports FC Mobile",
+      "publisher": "Electronic Arts",
+      "genre": "Sports (football)",
+      "sea_strongholds": ["Indonesia", "Vietnam", "Thailand", "Malaysia"],
+      "monetization": ["FC Points/gems", "Player packs & drafts", "Event passes"],
+      "spend_outlook": "HIGH (seasonal peak NOW)",
+      "events": [
+        {"name": "'The World's Game' event (unofficial World Cup), 8 weeks", "window": "2026-06-04 to 2026-07-30", "status": "confirmed", "spend_driver": "First World Cup event since FIFA split; Live OVR players update with real tournament results, driving daily engagement + pack/draft spend for 56 days"},
+        {"name": "Record Holders mini-event (Gerd Muller, Jairzinho icons)", "window": "2026-06-18 (expected)", "status": "leaked", "spend_driver": "Mini-pass purchase"}
+      ],
+      "card_insight": "World Cup years are FC Mobile's revenue super-cycle — the 2018 and 2022 World Cup events were the most popular in franchise history. Spend will track the real tournament schedule (June 11 - July 19): nudges can be timed to match days of SEA-followed teams.",
+      "nudge_example": "The World's Game is live for the entire World Cup — FC Points purchases earn bonus points on match days.",
+      "spend_channels": ["Google Play", "App Store"]
+    },
+    {
+      "rank": 9,
+      "name": "eFootball",
+      "publisher": "Konami",
+      "genre": "Sports (football)",
+      "sea_strongholds": ["Indonesia", "Vietnam", "Thailand", "Myanmar"],
+      "monetization": ["eFootball Coins", "National team packs (Premium/Regular)", "Chance Deals", "Epic/POTD player signings"],
+      "spend_outlook": "MEDIUM-HIGH (seasonal peak NOW)",
+      "events": [
+        {"name": "Football Festival campaign (FIFA-partnered)", "window": "2026-06-04 to 2026-07-23", "status": "confirmed", "spend_driver": "International Cup 2026 mode, national team packs (Portugal/England Epic packs; Japan/Brazil June 8), live content tied to real World Cup"},
+        {"name": "Player of the Day live cards", "window": "2026-06-13 to end of July", "status": "confirmed", "spend_driver": "Daily Chance Deal purchases tied to real match performances — daily microtransaction cadence"}
+      ],
+      "card_insight": "eFootball holds the actual FIFA partnership EA lost, and it's the football game of choice for much of mass-market SEA (strong on low-end Android). Its daily POTD mechanic creates high-frequency small transactions — ideal for demonstrating micro-spend enrichment.",
+      "nudge_example": "World Cup Players of the Day drop daily from June 13 — eFootball Coin top-ups earn double points through July.",
+      "spend_channels": ["Google Play", "App Store", "Konami web store"]
+    },
+    {
+      "rank": 10,
+      "name": "Honkai: Star Rail",
+      "publisher": "HoYoverse",
+      "genre": "Turn-based gacha RPG",
+      "sea_strongholds": ["Thailand", "Singapore", "Malaysia", "Philippines"],
+      "monetization": ["Oneiric Shards", "Express Supply Pass (monthly)", "Nameless Honor BP", "Limited banners (gacha)"],
+      "spend_outlook": "MEDIUM-HIGH",
+      "events": [
+        {"name": "v4.3 Phase 1: Mortenax Blade debut + Yao Guang rerun", "window": "2026-06-01 to 2026-06-24", "status": "confirmed", "spend_driver": "SP-variant of fan-favorite Blade; banner deadline June 24"},
+        {"name": "v4.3 Phase 2: Phainon + Cyrene reruns", "window": "2026-06-24 to 2026-07-14", "status": "confirmed", "spend_driver": "Two of the most popular 2025 units rerunning together"},
+        {"name": "Fate/stay night collab Part 2: Gilgamesh + Rin Tohsaka (v4.4)", "window": "2026-07-24 (expected)", "status": "confirmed (announced in 4.3 livestream)", "spend_driver": "Mega-IP collab banners historically smash revenue records; players are saving/topping up now"}
+      ],
+      "card_insight": "Same deadline-driven gacha mechanics as Genshin but with a stacked collab calendar. A cardholder topping up both HoYoverse titles is a high-LTV 'gacha whale' segment worth its own reward tier.",
+      "nudge_example": "Gilgamesh arrives with the Fate collab July 24 — stock up on Oneiric Shards now with 5x points.",
+      "spend_channels": ["Google Play", "App Store", "HoYoverse web store", "Razer Gold"]
+    }
+  ],
+  "cross_cutting_insights": [
+    {
+      "id": "world_cup_supercycle",
+      "title": "World Cup spend super-cycle (June 11 - July 19)",
+      "detail": "EA FC Mobile, eFootball, Roblox, and PUBG Mobile are all running World Cup-linked monetization simultaneously. Football-game top-ups in SEA will spike for 6 weeks. A card should run a tournament-length bonus category, with nudges timed to real match days."
+    },
+    {
+      "id": "local_rails_gap",
+      "title": "The local-rails blind spot (Vietnam/Indonesia)",
+      "detail": "A large share of SEA game spend flows through e-wallets (MoMo, ZaloPay, GoPay, ShopeePay), carrier billing, and prepaid voucher channels (Codashop, UniPin, Razer Gold, Garena prepaid, convenience-store Robux cards) rather than app-store billing. Card products that earn on these rails capture spend that app-store-centric analyses miss entirely. This is the single strongest differentiating insight for a SEA gamer card."
+    },
+    {
+      "id": "deadline_predictability",
+      "title": "Gacha deadlines make spend predictable",
+      "detail": "Genshin/HSR banners have hard public end-dates (June 24, June 30, July 14). MLBB collector resales and Free Fire anniversary windows behave the same way. Spend timing is forecastable from public event calendars — the core thesis of the enrichment POC."
+    },
+    {
+      "id": "june_17_collision",
+      "title": "June 17 is the densest single day",
+      "detail": "MLBB Season 41 + Hirara AND Honor of Kings Plus Update (4 heroes) both land June 17, with HoK's Canyon event June 27 and Free Fire OB54 June 24 right behind. Late June 2026 is an exceptional demo window for a 'spend radar' dashboard."
+    },
+    {
+      "id": "roblox_family_wallet",
+      "title": "Roblox is the family/youth wallet",
+      "detail": "Indonesia bookings grew ~700% YoY; APAC engagement +77%. Much of this spend is parent-funded via retail gift cards — a different cardholder persona (parent) and channel (convenience retail) than the core gamer."
+    },
+    {
+      "id": "anniversary_reactivation",
+      "title": "Anniversaries reactivate lapsed spenders",
+      "detail": "Free Fire's 9th Anniversary (June 24 - July 15) uses free premium currency (Magic Cube) to pull back lapsed players, then converts via legendary bundle resales. Card analog: win-back offers timed to game anniversaries."
+    }
+  ],
+  "source_urls": [
+    "https://gamingonphone.com/news/mobile-legends-bang-bang-june-2026-leaks-upcoming-new-skins-events-and-more/",
+    "https://gamingonphone.com/guides/mobile-legends-bang-bang-mlbb-allstar-2026-skins-all-rolling-tides-series-skins-prices-and-availability/",
+    "https://zenvan.store/en/jadwal-skin-mobile-legends-2026",
+    "https://www.heraldgoa.in/globe-nation/free-fire-ob54-update-advance-server-details-release-timeline-and-leaked-features/475910/",
+    "https://www.freefiremania.com.br/news/naruto-returns-to-free-fire-chapter-1-may-return-in-ob54.html",
+    "https://www.memuplay.com/blog/free-fire-9th-anniversary-guide.html",
+    "https://gamingonphone.com/news/honor-of-kings-plus-version-update-arrives-in-june-2026-with-new-heroes-reworks-and-more",
+    "https://www.gamsgo.com/blog/honor-of-kings-s15",
+    "https://game8.co/games/Genshin-Impact/archives/305012",
+    "https://allthings.how/genshin-impact-banners-june-2026-lohen-and-mauvika-now-live/",
+    "https://cellphones.com.vn/sforum/skin-lien-quan-thang-6-2026",
+    "https://www.investing.com/news/company-news/roblox-q1-2026-slides-strong-growth-amid-safetydriven-headwinds-93CH-4651643",
+    "https://coopboardgames.com/online-gaming/roblox/",
+    "https://www.pocketgamer.biz/games-are-getting-match-ready-for-the-fifa-world-cup-2026/",
+    "https://www.talkesport.com/news/pubg-mobile-4-5-update-beta-release-date-download-link-features-and-more/",
+    "https://www.bluestacks.com/blog/news/pubg-mobile-latest-events-leaks-en.html",
+    "https://www.ea.com/en/games/ea-sports-fc/fc-26/news/pitch-notes-fc26-the-worlds-game-update",
+    "https://www.fifamobileguide.com/the-worlds-game",
+    "https://gamingonphone.com/news/efootball-2026-football-festival-campaign-begins-this-june-4th-with-free-cards-national-team-packs-new-show-time-skill-and-more/",
+    "https://game8.co/games/Honkai-Star-Rail/archives/408381",
+    "https://www.mordorintelligence.com/industry-reports/southeast-asia-gaming-market",
+    "https://markwideresearch.com/southeast-asia-gaming-market"
+  ]
+}
