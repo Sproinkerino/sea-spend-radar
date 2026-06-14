@@ -13,63 +13,50 @@ import { Footer }            from './components/Footer';
 const data = rawData as RadarData;
 
 export default function App() {
-  const [selectedRegion, setSelectedRegion] = useState<string>('All');
+  const [region, setRegion] = useState('All');
 
-  const filteredCount =
-    selectedRegion === 'All'
-      ? data.games.length
-      : data.games.filter((g) => g.sea_strongholds.includes(selectedRegion)).length;
+  const filteredCount = region === 'All'
+    ? data.games.length
+    : data.games.filter(g => g.sea_strongholds.includes(region)).length;
 
   return (
-    <div className="min-h-screen bg-slate-900 text-slate-100">
+    <div className="min-h-screen bg-gray-50">
       <Header macroContext={data.macro_context} />
 
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-8 space-y-10">
 
-        {/* 1 — Opportunity cards (top, highlighted insights + logos) */}
+        {/* 1 — Opportunity highlight cards */}
         <OpportunityCards />
 
-        <hr className="border-slate-700/60" />
+        <hr className="border-gray-200" />
 
-        {/* 2 — Region filter + timeline */}
+        {/* 2 — Timeline (filter + gantt) */}
         <section>
-          <div className="flex items-baseline justify-between mb-4 flex-wrap gap-3">
+          <div className="flex items-start justify-between mb-4 flex-wrap gap-3">
             <div>
-              <h2 className="text-base font-semibold text-slate-200">
+              <h2 className="text-lg font-bold text-gray-900">
                 SEA Top 10 — Event Calendar
-                {selectedRegion !== 'All' && (
-                  <span className="ml-2 font-normal text-blue-400">· {selectedRegion}</span>
-                )}
+                {region !== 'All' && <span className="ml-2 font-normal text-[#FF6154]">· {region}</span>}
               </h2>
-              <p className="text-xs text-slate-500 mt-0.5">
-                June 1 – July 31, 2026 · hover any bar for event details
-              </p>
+              <p className="text-xs text-gray-400 mt-0.5">June 1 – July 31, 2026 · hover any bar for event detail</p>
             </div>
-            <FilterBar
-              regions={data.meta.region_scope}
-              selected={selectedRegion}
-              onChange={setSelectedRegion}
-              filteredCount={filteredCount}
-              totalCount={data.games.length}
-            />
+            <FilterBar regions={data.meta.region_scope} selected={region}
+              onChange={setRegion} filteredCount={filteredCount} totalCount={data.games.length} />
           </div>
-          <TimelineView games={data.games} selectedRegion={selectedRegion} />
+          <TimelineView games={data.games} selectedRegion={region} />
         </section>
 
-        <hr className="border-slate-700/60" />
+        <hr className="border-gray-200" />
 
         {/* 3 — Density chart */}
         <SpendDensityChart games={data.games} />
 
-        {/* 4 — Cross-cutting insights */}
+        {/* 4 — Insights */}
         <InsightsPanel insights={data.cross_cutting_insights} />
 
       </main>
 
-      <Footer
-        confidenceLevels={data.meta.confidence_levels}
-        sourceUrls={data.source_urls}
-      />
+      <Footer confidenceLevels={data.meta.confidence_levels} sourceUrls={data.source_urls} />
     </div>
   );
 }

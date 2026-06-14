@@ -1,35 +1,38 @@
 import type { CrossCuttingInsight } from '../types';
 
 const ICONS: Record<string, string> = {
-  world_cup_supercycle:    '⚽',
-  local_rails_gap:         '🏦',
-  deadline_predictability: '⏱',
-  june_17_collision:       '📅',
-  roblox_family_wallet:    '🎮',
-  anniversary_reactivation:'🎂',
+  world_cup_supercycle:     '⚽',
+  local_rails_gap:          '🏦',
+  deadline_predictability:  '⏱',
+  june_17_collision:        '📅',
+  roblox_family_wallet:     '🎮',
+  anniversary_reactivation: '🎂',
 };
 
-interface Props { insights: CrossCuttingInsight[] }
-
-export function InsightsPanel({ insights }: Props) {
+export function InsightsPanel({ insights }: { insights: CrossCuttingInsight[] }) {
   return (
     <section>
-      <h2 className="text-base font-semibold text-slate-200 mb-1">Cross-Cutting Insights</h2>
-      <p className="text-xs text-slate-500 mb-4">
-        Six headline signals that define the SEA gamer card opportunity
-      </p>
-      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3">
+      <SectionHeader title="Cross-Cutting Insights" sub="Six structural signals for the SEA gamer card opportunity" />
+      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3 mt-4">
         {insights.map((ins) => (
-          <div key={ins.id}
-            className="rounded-lg border border-slate-700 bg-slate-800/60 p-4 hover:border-slate-600 transition-colors duration-150">
+          <div key={ins.id} className="card p-4 hover:cursor-default">
             <div className="flex items-start gap-3 mb-2">
-              <span className="text-lg shrink-0 mt-0.5">{ICONS[ins.id] ?? '◆'}</span>
-              <h3 className="text-sm font-semibold text-slate-200 leading-snug">{ins.title}</h3>
+              <span className="text-xl shrink-0 mt-0.5">{ICONS[ins.id] ?? '◆'}</span>
+              <h3 className="text-sm font-semibold text-gray-900 leading-snug">{ins.title}</h3>
             </div>
-            <p className="text-[11px] text-slate-400 leading-relaxed pl-9">{ins.detail}</p>
+            <p className="text-xs text-gray-500 leading-relaxed pl-9">{ins.detail}</p>
           </div>
         ))}
       </div>
     </section>
+  );
+}
+
+export function SectionHeader({ title, sub }: { title: string; sub?: string }) {
+  return (
+    <div>
+      <h2 className="text-lg font-bold text-gray-900">{title}</h2>
+      {sub && <p className="text-xs text-gray-400 mt-0.5">{sub}</p>}
+    </div>
   );
 }

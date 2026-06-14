@@ -1,51 +1,39 @@
 import type { MacroContext } from '../types';
 
-interface Props {
-  macroContext: MacroContext;
-}
+interface Props { macroContext: MacroContext }
 
 export function Header({ macroContext: m }: Props) {
   return (
-    <header className="border-b border-slate-700 bg-slate-900">
-      <div className="max-w-[1400px] mx-auto px-6 py-6">
-        {/* Top row */}
+    <header className="bg-white border-b border-gray-200 sticky top-0 z-40">
+      <div className="max-w-[1400px] mx-auto px-6 py-4">
         <div className="flex items-center justify-between gap-6 flex-wrap">
-          <div>
-            <div className="flex items-center gap-3 mb-1">
-              <div className="w-7 h-7 rounded bg-orange-500 flex items-center justify-center shrink-0">
-                <span className="text-white text-xs font-bold">SR</span>
-              </div>
-              <h1 className="text-xl font-semibold text-slate-100 tracking-tight">
-                SEA Spend Radar
-              </h1>
-              <span className="text-slate-500 text-sm font-normal hidden sm:inline">
-                — Gamer Rewards Card · POC
-              </span>
+
+          {/* Brand */}
+          <div className="flex items-center gap-3">
+            <div className="w-8 h-8 rounded-lg flex items-center justify-center text-white text-xs font-bold shrink-0"
+              style={{ background: 'linear-gradient(135deg,#FF6154,#FF8C54)' }}>
+              SR
             </div>
-            <p className="text-xs text-slate-500 ml-10">
-              Maps live in-game events to cardholder spend windows · Southeast Asia · June 2026
-            </p>
+            <div>
+              <h1 className="text-base font-bold text-gray-900 leading-tight">SEA Spend Radar</h1>
+              <p className="text-[11px] text-gray-400 leading-tight">Gamer Rewards Card · Applied AI POC · Southeast Asia</p>
+            </div>
+          </div>
+
+          {/* Stat pills */}
+          <div className="flex flex-wrap gap-2 items-center">
+            <Pill label={`$${m.sea_gaming_market_2026_usd_bn}B market`} />
+            <Pill label={`${m.sea_gaming_cagr_pct}% CAGR`} />
+            <Pill label={`${m.mobile_share_of_sea_gaming_pct}% mobile`} />
+            <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-[11px] font-medium text-amber-700">
+              <span className="text-sm">⚽</span> FIFA World Cup · Live now
+            </span>
           </div>
 
           {/* Today badge */}
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded border border-slate-600 bg-slate-800">
-            <span className="w-1.5 h-1.5 rounded-full bg-orange-400 shrink-0" />
-            <span className="text-xs text-slate-300 font-medium">Today — June 13, 2026</span>
-          </div>
-        </div>
-
-        {/* Macro stats */}
-        <div className="mt-4 flex flex-wrap gap-2">
-          <Stat label="SEA Gaming Market (2026)" value={`$${m.sea_gaming_market_2026_usd_bn}B`} />
-          <Stat label="CAGR" value={`${m.sea_gaming_cagr_pct}%`} />
-          <Stat label="Mobile Share" value={`${m.mobile_share_of_sea_gaming_pct}%`} />
-          <Stat label="Free-to-Play" value={`${m.free_to_play_share_pct}%`} />
-          <Stat label="Largest Market" value="Indonesia · 29.5%" />
-          <Stat label="Top Genre" value="MOBA & Strategy · ~30%" />
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded border border-amber-600/50 bg-amber-500/10">
-            <span className="text-sm">⚽</span>
-            <span className="text-xs text-amber-400 font-medium">FIFA World Cup 2026</span>
-            <span className="text-xs text-slate-500">Jun 11 – Jul 19</span>
+          <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FF6154]/8 border border-[#FF6154]/25 shrink-0">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#FF6154] shrink-0" />
+            <span className="text-[11px] font-semibold text-[#FF6154]">Today — June 13, 2026</span>
           </div>
         </div>
       </div>
@@ -53,11 +41,10 @@ export function Header({ macroContext: m }: Props) {
   );
 }
 
-function Stat({ label, value }: { label: string; value: string }) {
+function Pill({ label }: { label: string }) {
   return (
-    <div className="flex items-baseline gap-2 px-3 py-1.5 rounded border border-slate-700 bg-slate-800/60">
-      <span className="text-xs font-semibold text-slate-200">{value}</span>
-      <span className="text-[11px] text-slate-500">{label}</span>
-    </div>
+    <span className="px-2.5 py-1 rounded-full bg-gray-100 border border-gray-200 text-[11px] font-medium text-gray-600">
+      {label}
+    </span>
   );
 }
